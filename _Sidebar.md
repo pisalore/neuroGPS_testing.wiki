@@ -11,6 +11,9 @@
   * [Tests Overview](Tests.wiki)
   * [Adapt the NeuroGPS outputs to the GT](Adapt_outputs.wiki)
   * [Oracle & LOSO Function](Oracle_LOSO.wiki)
+
+**Notes**
+* [Conclusive notes](notes.wiki)
  
 
 
