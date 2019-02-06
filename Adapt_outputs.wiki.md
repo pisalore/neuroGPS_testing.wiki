@@ -12,4 +12,4 @@ situated in the scripts folder. This script modified the output obtained from Ne
 > 3. Run the `globe_marker_script.py` and `rename_files_script.py`, to create the markers for the tests.
 > 4. The definitive marker files obtained with this process has a name like this: **x000938_T6_R2.marker**.
 
-Note that the name of the outputs it's foundamental.
+Note that the name of the outputs it's foundamental in the perspective of the tests.
