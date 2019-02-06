@@ -8,9 +8,10 @@ The main ideas behind the test are:
 
 For use the Oracle and LOSO function we need to obtain the outputs of NeuroGPS for each substantial combination of treshold and minimum radius for each stack of images. All these files have been computed in batch with NeuroGPS and saved in the _treshold_ folder. 
 
-> We have to adapt
+> We have to adapt the NeuroGPS outputs to the GT marker files to proceed with the tests. See [Adapt the NeuroGPS outputs to the GT](https://github.com/pisalore/neuroGPS_testing/wiki/Adapt_outputs.wiki) for more details.
 
-The task is: 
+
+Once adapted the outputs, the task is: 
 * calulate all the F1-score for each output for each 3D image and find the output that realizes the best one (ORACLE)
 * calculate the F1-score for the output obtained with the parametres predicted by the LOSO function.
 
