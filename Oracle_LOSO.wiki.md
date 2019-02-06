@@ -26,7 +26,7 @@ _A typical LOSO output that indicates the F1 result for the stack x013443 using 
 
 _Legend for read the output_:
 * **pred** indicates the neurons individuated by NeuroGPS;
-* **true** indicates the neurons actually in the stack analized;
+* **true** indicates the neurons actually in the analized stack;
 * **P** indicates the precision;
 * **R** indicates the recall;
 * **TP** indicates the true positivs;
