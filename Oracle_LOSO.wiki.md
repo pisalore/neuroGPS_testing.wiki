@@ -27,3 +27,12 @@ _A typical final output ot the Oracle function, that indicates the treshold and 
 Solving max weight matching (257 nodes, 141 edges)
 |pred|=116 |true|=141  P: 92.24 / R: 75.89 / F1: 83.27 ==== TP: 107 / FP: 9 / FN: 34
 
+
+_Legend for read the output_:
+* **pred** indicates the neurons individuated by NeuroGPS;
+* **true** indicates the neurons actually in the stack analized;
+* **P** indicates the precision;
+* **R** indicates the recall;
+* **TP** indicates the true positivs;
+* **FP** indicates the false positives;
+* **FN** indicates the false negatives;
