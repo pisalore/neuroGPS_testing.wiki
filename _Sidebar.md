@@ -6,4 +6,8 @@
 
 **The NeuroGPS Software**
   * [Start with NeuroGPS](Start_NeuroGPS.wiki)
+
+**Testing procedures**
   * [Adapt the NeuroGPS outputs to the GT](Adapt_outputs.wiki)
+
+
