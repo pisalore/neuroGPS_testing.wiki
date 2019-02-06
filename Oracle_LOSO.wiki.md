@@ -19,6 +19,7 @@ _A typical final output ot the Oracle function, that indicates the treshold and 
 >LOSO FOR THE STACK: x013442.marker . CALCULATING F1 WITH TRESHOLD AND MIN RADIUS T5_R5
 Solving max weight matching (257 nodes, 141 edges)
 |pred|=116 |true|=141  P: 92.24 / R: 75.89 / F1: 83.27 ==== TP: 107 / FP: 9 / FN: 34
+
 _A typical LOSO output that indicates the F1 result for the stack x013443 using the predicted parametres treshold = 5 and minimum radius = 5_.
 
 
