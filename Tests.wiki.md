@@ -9,7 +9,7 @@ The main ideas behind the test are:
 For use the Oracle and LOSO function we need to obtain the outputs of NeuroGPS for each substantial combination of treshold and minimum radius for each stack of images. All these files have been computed in batch with NeuroGPS and saved in the _treshold_ folder. 
 
 The task is: 
-* calulate the best F1-score for each output (ORACLE)
+* calulate all the F1-score for each output for each 3D image and find the output that realizes the best one (ORACLE)
 * calculate the F1-score for the output obtained with the parametres predicted by the LOSO function.
 
 To compute these F1-scores we use the `F1_ORACLE_LOSO.py` comparing each output with the corresponding GT marker file.
