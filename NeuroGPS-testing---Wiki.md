@@ -1,3 +1,5 @@
+![]("https://user-images.githubusercontent.com/38066025/52339139-92a87b00-2a0c-11e9-95bc-1ec201eb5c21.png")
+
 NeuroGPS is an algorithm that locates neurons in 3D micriscopic images of brain. The idea is to test the accuracy of this algorithm with 3D microscopic stack of images of different areas of a mouse brain. This work is done to understand if it will be possibile to make a complete human brain scan with algorithm that automatically locates neurons, with all the benefits that it could bring out to medical research.
 For testing the accuracy of the algorithm the idea is to compare the output of NeuroGPS for a stack with the corresponding ground truth, a marker file where all neurons have been annotated by an expert predictor.
 In these wiki pages it is explained how to:
