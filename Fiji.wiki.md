@@ -1,1 +1,1 @@
-c
+Each dataset's images stack consists in 268 2D images that together form a 3D image. NeuroGPS needs an input of a singular 3D image, so it's necessary to put together the 268 2D images to create a unique 3D image.
