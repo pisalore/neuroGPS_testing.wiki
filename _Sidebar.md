@@ -4,12 +4,6 @@
 **Dataset Creation**
   * [2D to 3D images with Fiji](Fiji.wiki)
 
-**[Vaa3D Virtual Reality](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-Vaa3D-VR)**
-
-**[Vaa3d Plugins](Vaa3DPlugins.wiki)**
-
-**[Plugin List](PluginList.wiki)**
-
-**Converting Big-Image-Data**
-  * [TeraConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/TeraConverter)
+**The NeuroGPS Software**
+  * [Start with NeuroGPS](Start_NeuroGPS.wiki)
   * [ParaConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter)
