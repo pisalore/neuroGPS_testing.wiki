@@ -12,4 +12,4 @@ It is important to find a good combination of treshold and minimum radius values
 The binary treshold serves to the binarization process, the minimum radius for the probing.
 After the computation, an .swc output is obtained; there are annotated the neurons found by NeuroGPS.
 
-A more detailed User Guide of NeuroGPS ( where system requirements, installation procedure and more are specified) is available for dowload [here](https://sourceforge.net/projects/neurogps-tree/files/), precisely clicking on _NeuroGPS-Tree User Guide.zip_in
+A more detailed User Guide of NeuroGPS ( where system requirements, installation procedure and more are specified) is available for dowload [here](https://sourceforge.net/projects/neurogps-tree/files/), precisely clicking on _ NeuroGPS-Tree User Guide.zip_
