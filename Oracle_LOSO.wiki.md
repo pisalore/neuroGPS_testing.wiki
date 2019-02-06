@@ -1,0 +1,2 @@
+We are now ready to test NeuroGPS using our dataset.
+The test file is `F1_ORACLE_LOSO.py`, where are implemented the Oracle and Leave-One-Stack-Out functions, described in [Tests Overview ](https://github.com/pisalore/neuroGPS_testing/wiki/Tests.wiki) section. 
