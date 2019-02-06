@@ -6,4 +6,4 @@
 
 **The NeuroGPS Software**
   * [Start with NeuroGPS](Start_NeuroGPS.wiki)
-  * [ParaConverter](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/ParaConverter)
+  * [Adapt the NeuroGPS output to the GT](Adapt_outputs.wiki)
