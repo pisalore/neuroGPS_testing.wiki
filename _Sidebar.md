@@ -1,5 +1,5 @@
 # For Users
-**[Demo Movies](DemoMovies.wiki)**
+**[Home](Home.wiki)**
 
 **[User Manual](UserManual.wiki)**
 
