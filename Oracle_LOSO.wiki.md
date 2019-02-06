@@ -8,7 +8,9 @@ DEBUG reading treshold\treshold_7\T7_R5\x007038_T7_R5.marker...
 Solving max weight matching (840 nodes, 544 edges)
 |pred|=189 |true|=651  P: 93.65 / R: 27.19 / F1: 42.14 ==== TP: 177 / FP: 12 / FN: 474
 
-_A typical output that describes the F1-score calculation for the output of NeuroGPS for the stack x007038 with treshold = 7 and minimum radius = 5_
+_A typical output that describes the F1-score calculation for the output of NeuroGPS for the stack x007038 with treshold = 7 and minimum radius = 5_.
 
 > |SUBSTACK|: x004647.marker |TRESHOLD AND MIN RADIUS USED|: T4_R3 |BEST F1|: 78.86
+
+_A typical final output ot the Oracle function, that indicates the treshold and minimum radius values that realizes the best F1-score for the x004647 stack_.
 
