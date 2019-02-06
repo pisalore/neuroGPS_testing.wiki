@@ -8,4 +8,4 @@ Each dataset's stack of images consists in 268 2D images that together form a 3D
 The .tiff file created with Fiji will be the input for NeuroGPS to automatically find the neurons in the correponding stack.
 
 ![immagine6](https://user-images.githubusercontent.com/38066025/52346091-1a978080-2a1f-11e9-8357-9c52cad632c0.jpg)
-_A 3D images stack visualized in Vaa3D._
+_A 3D images stack obtained with Fiji visualized in Vaa3D._
