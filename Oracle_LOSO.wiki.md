@@ -1,7 +1,7 @@
 We are now ready to test NeuroGPS using our dataset.
 The test file is `F1_ORACLE_LOSO.py`, where are implemented the Oracle and Leave-One-Stack-Out functions, described in [Tests Overview ](https://github.com/pisalore/neuroGPS_testing/wiki/Tests.wiki) section. 
 The computation is divided into two parts:
-* # **Oracle function**. For each stack, it's calculated the couple of treshold-minimum radius that realize the best F1-score. All the results are desplayed. At the best treshold, minimum radius and F1-score are hghlightd for each stack.
+* **Oracle function**. For each stack, it's calculated the couple of treshold-minimum radius that realize the best F1-score. All the results are desplayed. At the best treshold, minimum radius and F1-score are hghlightd for each stack.
 
 > Treshold and min. radius:  T7_R5
 DEBUG reading treshold\treshold_7\T7_R5\x007038_T7_R5.marker...
@@ -20,4 +20,5 @@ _A typical output that describes the F1-score calculation for the output of Neur
 > |SUBSTACK|: x004647.marker |TRESHOLD AND MIN RADIUS USED|: T4_R3 |BEST F1|: 78.86
 
 _A typical final output ot the Oracle function, that indicates the treshold and minimum radius values that realizes the best F1-score for the x004647 stack_.
+
 
