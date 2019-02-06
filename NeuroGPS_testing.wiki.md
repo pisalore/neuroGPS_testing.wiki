@@ -8,3 +8,5 @@ In these wiki pages it is explained how to:
 - find neurons with NeuroGPS in a 3D stack of microscopic images of mouse brain areas;
 - adapt the NeuroGPS output to the ground truth marker files;
 - calculate the F1-score thanks to Python code, comparing the Ground Truth markers and the NeuroGPS outputs.
+
+Here's a paper that describe in detail the ideas behind the implementation of NeuroGPS: [NeuroGPS: automated localization of neurons for brain circuits using L1 minimization model](https://www.nature.com/articles/srep01414)
