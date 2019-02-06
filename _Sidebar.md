@@ -1,5 +1,5 @@
 # For Users
-**[Home](Home.wiki)**
+**[Home](Home - NeuroGPS testing)**
 
 **[User Manual](UserManual.wiki)**
 
