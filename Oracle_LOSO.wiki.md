@@ -14,7 +14,7 @@ _A typical output that describes the F1-score calculation for the output of Neur
 
 _A typical final output ot the Oracle function, that indicates the treshold and minimum radius values that realizes the best F1-score for the x004647 stack_.
 
-* **Leave-One-Stack-Out function**. LOSO function is implemented in the second part of the code and uses the results obtained by the Oracle function. LOSO indicate to use for the _nth stack_ the treshold and minimum radius values which allowed to realize the higher F1-score among all the other _n-1_ stack of images. 
+* **Leave-One-Stack-Out function**. LOSO function is implemented in the second part of the code and uses the results obtained by the Oracle function. LOSO indicate to use the treshold and minimum radius values, which allowed to realize the higher F1-score among all the other _n-1_ stack of images, for the _nth stack_. 
 
 >LOSO FOR THE STACK: x013442.marker . CALCULATING F1 WITH TRESHOLD AND MIN RADIUS T5_R5
 Solving max weight matching (257 nodes, 141 edges)
