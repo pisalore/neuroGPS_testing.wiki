@@ -3,6 +3,4 @@ The test file is `F1_ORACLE_LOSO.py`, where are implemented the Oracle and Leave
 The computation is divided into two parts:
 * **Oracle function**. For each stack, it's calculated the couple of treshold-minimum radius that realize the best F1-score. All the results are desplayed. At the best treshold, minimum radius and F1-score are hghlightd for each stack.
 
->-----------------------------------------------------------------------------------------------
-|SUBSTACK|: x004647.marker |TRESHOLD AND MIN RADIUS USED|: T4_R3 |BEST F1|: 78.86
------------------------------------------------------------------------------------------------
+> |SUBSTACK|: x004647.marker |TRESHOLD AND MIN RADIUS USED|: T4_R3 |BEST F1|: 78.86
