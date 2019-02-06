@@ -9,13 +9,6 @@ Solving max weight matching (840 nodes, 544 edges)
 |pred|=189 |true|=651  P: 93.65 / R: 27.19 / F1: 42.14 ==== TP: 177 / FP: 12 / FN: 474
 
 _A typical output that describes the F1-score calculation for the output of NeuroGPS for the stack x007038 with treshold = 7 and minimum radius = 5_  
-* **pred** indicates the neurons individuated by NeuroGPS;
-* **true** indicates the neurons actually in the stack analized;
-* **P** indicates the precision;
-* **R** indicates the recall;
-* **TP** indicates the true positivs;
-* **FP** indicates the false positives;
-* **FN** indicates the false negatives;
 
 > |SUBSTACK|: x004647.marker |TRESHOLD AND MIN RADIUS USED|: T4_R3 |BEST F1|: 78.86
 
@@ -26,6 +19,8 @@ _A typical final output ot the Oracle function, that indicates the treshold and 
 >LOSO FOR THE STACK: x013442.marker . CALCULATING F1 WITH TRESHOLD AND MIN RADIUS T5_R5
 Solving max weight matching (257 nodes, 141 edges)
 |pred|=116 |true|=141  P: 92.24 / R: 75.89 / F1: 83.27 ==== TP: 107 / FP: 9 / FN: 34
+_A typical LOSO output that indicates the F1 result for the stack x013443 using the predicted parametres treshold = 5 and minimum radius = 5_.
+
 
 
 _Legend for read the output_:
