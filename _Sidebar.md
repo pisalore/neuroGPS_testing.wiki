@@ -9,5 +9,7 @@
 
 **Testing procedures**
   * [Adapt the NeuroGPS outputs to the GT](Adapt_outputs.wiki)
+  * [Oracle Function](Oracle.wiki)
+  * [Leave-One-Stack-Out Function.](LOSO.wiki)
 
 
