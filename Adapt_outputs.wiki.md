@@ -10,6 +10,6 @@ situated in the scripts folder. This script modified the output obtained from Ne
 > 1. generate all the substantial outputs for that stacks with NeuroGPS;
 > 2. save these outputs with a name that starts with x, in a dedicated folder, specifying treshold and min radius used to obtain that output. For example, if I have a stack named x000938.tiff and I want to use NeuroGPS to find neurons in this stack with treshold = 6 and min. radius = 2, I'll save the output (specifying the route in the batch options of NeuroGPS) like this: _treshold/treshold6/T6_R2/x000938.swc_.
 > 3. Run the `globe_marker_script.py` and `rename_files_script.py`, to create the markers for the tests.
-> 4. The definitive marker file obtained is **x000938_T6_R2.marker**.
+> 4. The definitive marker files obtained with this process has a name like this: **x000938_T6_R2.marker**.
 
 Note that the name of the outputs it's foundamental.
