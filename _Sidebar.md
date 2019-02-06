@@ -6,4 +6,4 @@
 
 **The NeuroGPS Software**
   * [Start with NeuroGPS](Start_NeuroGPS.wiki)
-  * [Adapt the NeuroGPS output to the GT](Adapt_outputs.wiki)
+  * [Adapt the NeuroGPS outputs to the GT](Adapt_outputs.wiki)
