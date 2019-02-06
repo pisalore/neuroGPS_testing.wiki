@@ -22,6 +22,8 @@ Solving max weight matching (257 nodes, 141 edges)
 
 _A typical LOSO output that indicates the F1 result for the stack x013443 using the predicted parametres treshold = 5 and minimum radius = 5_.
 
+The aim using the LOSO function it's to find a set of parametres treshold_minimum radius that compute a good F1-score for all stacks.
+
 
 
 _Legend for read the output_:
