@@ -1,1 +1,3 @@
 NeuroGPS is an algorithm that locates neurons in 3D micriscopic images of brain. The idea is to test the accuracy of this algorithm with 3D microscopic stack of images of different areas of a mouse brain. This work is done to understand if it will be possibile to make a complete human brain scan with an automtic algorithm that locates neurons, with all the benefits that it could bring out to medeical research.
+In these wiki pages is explain how to:
+- find neurons with NeuroGPS in a 3D stack of microscopic images of mouse brain areas
