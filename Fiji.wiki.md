@@ -3,5 +3,6 @@ Each dataset's stack of images consists in 268 2D images that together form a 3D
 2. Drag and drop the 268 2D images of a dataset's stack in Fiji.
 3. Click on the "Stk" button in the menu bar, than "Convert Images to Stack".
 4. Save the resultating 3D image .tiff file.
+5. Repeat these operations for each stack of images in the dataset.
 
 The .tiff file created with Fiji will be the input for NeuroGPS to automatically find the neurons in the correponding stack.
