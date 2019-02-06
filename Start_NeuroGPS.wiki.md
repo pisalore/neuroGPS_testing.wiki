@@ -13,3 +13,5 @@ The binary treshold serves to the binarization process, the minimum radius for t
 After the computation, an .swc output is obtained; there are annotated the neurons found by NeuroGPS.
 
 A more detailed User Guide of NeuroGPS ( where system requirements, installation procedure and more are specified) is available for dowload [here](https://sourceforge.net/projects/neurogps-tree/files/), precisely clicking on _NeuroGPS-Tree User Guide.zip_.
+
+![neurogpsinterfacepng](https://user-images.githubusercontent.com/38066025/52345586-e8d1ea00-2a1d-11e9-96de-d55e18156bea.PNG)
