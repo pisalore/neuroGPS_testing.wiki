@@ -2,7 +2,7 @@
 **[Home](NeuroGPS_testing.wiki)**
 
 **Dataset Creation**
-  * [2D to 3D images with Fiji](Vaa3DNeuron1.wiki)
+  * [2D to 3D images with Fiji](Fiji.wiki)
 
 **[Vaa3D Virtual Reality](https://github.com/Vaa3D/Vaa3D_Wiki/wiki/User-Guide-for-Vaa3D-VR)**
 
