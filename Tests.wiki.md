@@ -1,4 +1,4 @@
-Now that we have the images stacks in 3D thanks to Fiji (see the [Fiji section](https://github.com/pisalore/neuroGPS_testing/wiki/Fiji.wiki) and the NeuroGPS software initialized (see the [NeuroGPS section](https://github.com/pisalore/neuroGPS_testing/wiki/Start_NeuroGPS.wiki) we can proceed with the tests.
+Now that we have the images stacks in 3D thanks to Fiji (see the [Fiji section](https://github.com/pisalore/neuroGPS_testing/wiki/Fiji.wiki)) and the NeuroGPS software is initialized (see the [NeuroGPS section](https://github.com/pisalore/neuroGPS_testing/wiki/Start_NeuroGPS.wiki)) we can proceed with the tests.
 
 The tests are used to verify the accuracy of the algorithm in detecting neurons. To do this we use the `eval_perf.py` code, where is implemented the function that computes the precision, the recall and the F1-score of a NeuroGPS's output.
 
