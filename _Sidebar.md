@@ -1,4 +1,4 @@
-# For Users
+# NeuroGPS testing wiki
 **[Home](NeuroGPS_testing.wiki)**
 
 **Dataset Creation**
