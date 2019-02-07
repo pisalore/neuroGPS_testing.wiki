@@ -1,4 +1,5 @@
 **Bibliography**:
+
 Marco Paciscopi. "Multi-view Cell Identification in mouse whole-brain images". Master Thesis in Computer Science Engineering, Università degli Studi di Firenze, 2013/2014.
 
 Lorenzo Pisaneschi. "An application of NeuroGPS on light sheet microscopic images (degree thesis at UNIFI).". Bachelor's thesis in Computer Science Engineering, Università degli Studi di Firenze, 2017/2018.
