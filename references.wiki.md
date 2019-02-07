@@ -5,9 +5,14 @@ Lorenzo Pisaneschi. "An application of NeuroGPS on light sheet microscopic image
 
 **Links:**
 https://www.nature.com/articles/srep01414
+
 https://fiji.sc/
+
 https://www.python.org/
+
 http://home.penglab.com/proj/vaa3d/home/index.html
+
 https://www.allencell.org/
+
 https://alleninstitute.org/what-we-do/brain-science/research/products-tools/vaa3d/
 
